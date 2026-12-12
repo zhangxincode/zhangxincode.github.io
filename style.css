@@ -256,7 +256,7 @@ a { text-decoration: none; }
 .education-details p { color: var(--text-secondary); }
 .paper-box {
     display: grid;
-    grid-template-columns: 132px minmax(0, 1fr);
+    grid-template-columns: 156px minmax(0, 1fr);
     align-items: stretch;
     overflow: hidden;
     margin-bottom: 14px;
@@ -289,7 +289,8 @@ a { text-decoration: none; }
     align-items: center;
     min-width: 0;
     text-align: center;
-    overflow-wrap: anywhere;
+    overflow-wrap: normal;
+    word-break: normal;
     gap: 10px;
     padding: 18px 16px;
     background: linear-gradient(180deg, rgba(255,245,232,.92) 0%, rgba(255,238,213,.98) 100%);
